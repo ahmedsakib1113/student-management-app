@@ -28,7 +28,7 @@ Data is kept in memory, so it resets to the three starter records when the page 
 | Git | Any recent version | `git --version` |
 | Browser | Latest Chrome or Edge recommended | – |
 
-Tested with Node.js 22.23.5, npm 10.9.9, Next.js 16.5.1, React 19.3.1 and TypeScript 5.9.3.
+Tested with Node.js 24.22.1, npm 11.19.1, Next.js 16.5.1, React 19.3.1 and TypeScript 5.9.3.
 
 ## Setup and run
 
