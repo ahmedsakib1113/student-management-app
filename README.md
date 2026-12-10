@@ -2,6 +2,8 @@
 
 A small responsive web app for managing a list of students, built with Next.js (App Router), React and TypeScript for the AQWise internship technical assessment.
 
+**Live version:** https://ahmedsakib1113.github.io/student-management-app/
+
 ## Features
 
 - Displays student records (name, course, age), starting with the three records from the assessment brief
@@ -43,8 +45,9 @@ Open http://localhost:3000 in your browser. Stop the server with `Ctrl + C`.
 
 ```bash
 npm run build
-npm start
 ```
+
+The app is built as a static site into the `out/` folder, with paths set for the `/student-management-app/` address on GitHub Pages. Every push to `main` deploys it to GitHub Pages through [.github/workflows/deploy.yml](.github/workflows/deploy.yml).
 
 ### Lint
 
