@@ -47,7 +47,7 @@ Open http://localhost:3000 in your browser. Stop the server with `Ctrl + C`.
 npm run build
 ```
 
-The app is built as a static site into the `out/` folder, with paths set for the `/student-management-app/` address on GitHub Pages. Every push to `main` deploys it to GitHub Pages through [.github/workflows/deploy.yml](.github/workflows/deploy.yml).
+The app is built as a static site into the `out/` folder, with paths set for the `/student-management-app/` address on GitHub Pages. The live version is served from the contents of `out/` on the `gh-pages` branch.
 
 ### Lint
 
